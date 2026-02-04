@@ -1,0 +1,34 @@
+[
+  {
+    "Id": "cc1d2ed1-29d7-4b0e-8e23-c4d12693d9d1",
+    "Timestamp": "2026-02-02T13:18:39.850762+01:00",
+    "Type": 1,
+    "Description": "vacation",
+    "Amount": 350,
+    "Date": "2026-02-02"
+  },
+  {
+    "Id": "82fb717b-d8a7-4d23-a29f-97f0e7eb6675",
+    "Timestamp": "2026-02-02T13:20:13.827201+01:00",
+    "Type": 1,
+    "Description": "catfood",
+    "Amount": 13,
+    "Date": "2026-02-02"
+  },
+  {
+    "Id": "e24f9850-b0d4-454c-97fa-ba748be61c49",
+    "Timestamp": "2026-02-02T14:23:36.19728+01:00",
+    "Type": 1,
+    "Description": "cupcakes",
+    "Amount": 134,
+    "Date": "2026-02-02"
+  },
+  {
+    "Id": "054a6c96-40a4-4bd1-a85d-de79621a586a",
+    "Timestamp": "2026-02-02T15:18:49.390669+01:00",
+    "Type": 0,
+    "Description": "BONUS",
+    "Amount":  0,
+    "Date": "2026-02-02"
+  }
+]
